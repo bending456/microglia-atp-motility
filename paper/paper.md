@@ -260,7 +260,7 @@ For external comparisons we reused eight earlier simulations of the fixed rising
 
 ## Data and code availability
 
-The archive includes the one-hour simulator, refits, equal-path and paired controls, verification scripts, equations, parameter sources, tables and plotting code for all 24 figures. Earlier screening and tissue results are supplied as tables. The original movies and animal-level trajectories were unavailable. The model repository is [github.com/bending456/microglia-atp-motility](https://github.com/bending456/microglia-atp-motility). The original software is licensed under MIT. The original text, figures and simulation data are licensed under CC BY 4.0. Third-party material retains its own terms.
+The archive includes the one-hour simulator, refits, equal-path and paired controls, verification scripts, equations, parameter sources, tables and plotting code for all 24 figures. Earlier screening and tissue results are supplied as tables. The original movies and animal-level trajectories were unavailable. The model repository is [github.com/bending456/microglia-atp-motility](https://github.com/bending456/microglia-atp-motility). The Zenodo DOI for version 1.0.0 is [10.5281/zenodo.25440755](https://doi.org/10.5281/zenodo.25440755). The original software is licensed under MIT. The original text, figures and simulation data are licensed under CC BY 4.0. Third-party material retains its own terms.
 
 ## Declarations
 

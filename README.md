@@ -10,6 +10,8 @@ This project tests whether similar mean tip speeds can conceal differences in th
 
 [Source repository](https://github.com/bending456/microglia-atp-motility) · [How to cite](CITATION.cff) · [Licences and attribution](NOTICE.md)
 
+Archive for this version · [doi:10.5281/zenodo.25440755](https://doi.org/10.5281/zenodo.25440755)
+
 The [MIT licence](LICENSE) covers original software. [CC BY 4.0](LICENSES/CC-BY-4.0.txt) covers original writing, figures and simulation data. The [source notice](NOTICE.md) identifies published inputs that retain their original terms.
 
 ## Start here
