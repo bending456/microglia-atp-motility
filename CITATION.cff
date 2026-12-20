@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: Please cite this version of the simulation software. See NOTICE.md for data attribution
+  and the separate CC BY 4.0 terms.
+type: software
+title: Microglia ATP motility model and analysis code
+authors:
+- family-names: Chun
+  given-names: Byeong Jae
+  affiliation: Catalent Pharmaceutical Solutions
+version: 1.0.0
+repository-code: https://github.com/bending456/microglia-atp-motility
+license: MIT
+keywords:
+- microglia
+- ATP
+- ADP
+- process motility
+- computational neuroscience
+- stochastic modelling
+abstract: Simulation and analysis software accompanying the study “Dissociation of microglial
+  process speed and directional convergence in a model of ATP-guided motility”. Includes the
+  one-hour controls, receptor and motility models, tracking analyses and reference tables.

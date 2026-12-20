@@ -1,0 +1,122 @@
+block,parameter,value,units,scope,source,note
+P2X4,kon,1251023.1518686565,M^-1 s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,koff,22.941551186644368,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,beta2,18.469781828652465,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,alpha2,48.88555921731299,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,beta3,221.7281241180547,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,alpha3,34.38146187704776,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,kon_o,2000000.0,M^-1 s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,d2,0.17771681910023618,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,d3,0.36100793990918983,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,dr3,0.02,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,kon_d,2000000.0,M^-1 s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,koff_d,0.3330323502260739,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,r,0.006315382951828269,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,g,7.958157023875851,nS,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,Pf,0.11,1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X4,E_rev,0.0,mV,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,kon_N,30000.0,M^-1 s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,koff_N,25.517429789435294,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,kon_S,30000.0,M^-1 s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,koff_S,3.395965846482744,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,beta2_N,20.0,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,alpha2_N,100.0,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,beta3_N,233.06336844750012,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,alpha3_N,17.18761441352007,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,beta2_S,20.0,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,alpha2_S,20.0,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,beta3_S,200.0,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,alpha3_S,3.78533849941619,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,kon_oN,30000.0,M^-1 s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,kon_oS,30000.0,M^-1 s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,Lambda0,0.002124413906912094,1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,lam,0.00961984883208508,s^-1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,phi,1.0,1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,g_N,2.1109452476571207,nS,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,g_S,6.332835742971362,nS,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,Pf,0.046,1,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2X7,E_rev,0.0,mV,both,migration/vendor/fitted_params.json via p2x_markov.py,
+P2Y_Gq,kon,5000000.0,M^-1 s^-1,both,migration/vendor/ca_cascade.py P2YParams,
+P2Y_Gq,koff,5.0,s^-1,both,migration/vendor/ca_cascade.py P2YParams,
+P2Y_Gq,des,0.1,s^-1,both,migration/vendor/ca_cascade.py P2YParams,
+P2Y_Gq,des_r,0.001,s^-1,both,migration/vendor/ca_cascade.py P2YParams,
+P2Y_Gq,kon_d,5000000.0,M^-1 s^-1,both,migration/vendor/ca_cascade.py P2YParams,
+P2Y_Gq,koff_d,0.5,s^-1,both,migration/vendor/ca_cascade.py P2YParams,
+P2Y_Gq,rec,0.01,s^-1,both,migration/vendor/ca_cascade.py P2YParams,
+P2Y_Gq,rec_rev,0.0001,s^-1,both,migration/vendor/ca_cascade.py P2YParams,
+Ca,kG,0.716294947131999,s^-1,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,kGoff,1.0,s^-1,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,v_plc,3.139379306571458,uM/s,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,K_plc_ca,0.3,uM,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,k_ip3,0.1795008432907212,s^-1,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,IP3_rest,0.01,uM,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,v_ip3r,2.570261249783077,s^-1,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,d1,0.13,uM,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,d2,1.049,uM,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,d3,0.9434,uM,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,d5,0.08234,uM,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,a2,0.9323347503986368,uM^-1 s^-1,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,v_erleak,0.11,s^-1,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,c1,0.185,1,both,migration/vendor/ca_params.json and CaParams,ER to cytosol volume ratio. Net membrane flux equals d(c + c1 * Ca_ER / b)/dt.
+Ca,beta_er,0.050111604006795596,1,both,migration/vendor/ca_params.json and CaParams,Effective relative ER transfer coefficient b in d(Ca_ER)/dt = -b * J / c1. Under constant linear buffering b = f_ER / f_cyt for incremental free fractions.
+Ca,v_serca,1.9831625500628633,uM/s,both,migration/vendor/ca_params.json and CaParams,Maximal uptake in free cytosolic uM/s. Internal exchange J is release plus leak minus uptake.
+Ca,K_serca,0.1,uM,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,v_pmca,1.0279648409808908,uM/s,both,migration/vendor/ca_params.json and CaParams,Maximal plasma membrane extrusion in free cytosolic uM/s.
+Ca,K_pmca,0.3,uM,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,v_soce,0.2576514130907075,uM/s,both,migration/vendor/ca_params.json and CaParams,Maximal store-operated entry in free cytosolic uM/s.
+Ca,K_soce,2.0,uM,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,n_soce,4.0,1,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,tau_soce,20.0,s,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,Ca_rest,0.08,uM,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,vol_pL,0.75,pL,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,beta_free,0.006150849076701354,1,both,migration/vendor/ca_params.json and CaParams,P2X current gain for conversion to free cytosolic Ca influx. It corresponds to f_cyt under constant linear buffering.
+Ca,w_p2x4,1.0,1,both,migration/vendor/ca_params.json and CaParams,Base P2X4 influx multiplier. The fast solver holds e4 and surface factor s4 fixed within each 0.5 s current calculation and uses the mean of the endpoint conductances.
+Ca,w_p2x7,1.0,1,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,w_p2y,1.0,1,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,ext_ca,1.0,1,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,serca_block,0.0,1,both,migration/vendor/ca_params.json and CaParams,fixed values in tools/sensitivity_kernels.c or derived weights for fast solver
+Ca,V,-60.0,mV,both,migration/vendor/ca_cascade.py,holding potential
+Ca,F,96485.332,C/mol,both,migration/vendor/p2x_markov.py,
+Ca,Ca_valence,2,1,both,migration/vendor/ca_cascade.py,
+Ca,J_pmleak,0.06664671033738255,uM/s,both,migration/vendor/ca_cascade.py,derived at rest
+MigParams,V_atpase,0.05,uM/s,inactive,migration/migration_model.py tip_speed_params,culture settings superseded by explicit field
+MigParams,Km_atp,17.0,uM,inactive,migration/migration_model.py tip_speed_params,culture settings superseded by explicit field
+MigParams,V_adpase,0.04,uM/s,inactive,migration/migration_model.py tip_speed_params,culture settings superseded by explicit field
+MigParams,Km_adp,22.0,uM,inactive,migration/migration_model.py tip_speed_params,culture settings superseded by explicit field
+MigParams,kon,2000000.0,M^-1 s^-1,both,migration/migration_model.py tip_speed_params,
+MigParams,koff,4.0,s^-1,both,tools/turnover_rates.py adapted,
+MigParams,atp_rel,0.01,1,both,migration/migration_model.py tip_speed_params,
+MigParams,des,0.003,s^-1,both,tools/turnover_rates.py adapted,"baseline RA to RAd, multiplied by strength in desens candidates"
+MigParams,des_r,0.0003,s^-1,both,tools/turnover_rates.py adapted,
+MigParams,kon_d,2000000.0,M^-1 s^-1,both,migration/migration_model.py tip_speed_params,
+MigParams,koff_d,0.4,s^-1,both,tools/turnover_rates.py adapted,
+MigParams,rec,0.003,s^-1,both,migration/migration_model.py tip_speed_params,
+MigParams,rec_rev,1e-05,s^-1,both,migration/migration_model.py tip_speed_params,
+MigParams,kGi,1.0,s^-1,both,migration/migration_model.py tip_speed_params,
+MigParams,kGioff,1.0,s^-1,both,migration/migration_model.py tip_speed_params,
+MigParams,w_gi_plc,3.0,1,both,migration/migration_model.py tip_speed_params,
+MigParams,k_pi3k,0.05,s^-1,both,migration/migration_model.py tip_speed_params,
+MigParams,k_pten,0.1,s^-1,both,migration/migration_model.py tip_speed_params,
+MigParams,i0,0.2,1,both,migration/migration_model.py tip_speed_params,
+MigParams,tau_I,60.0,s,both,migration/migration_model.py tip_speed_params,
+MigParams,f0_ca,0.7,1,both,migration/migration_model.py tip_speed_params,
+MigParams,K_ca_pi3k,0.3,uM,both,migration/migration_model.py tip_speed_params,
+MigParams,n_ca_pi3k,2.0,1,both,migration/migration_model.py tip_speed_params,
+MigParams,k_akt,0.02,s^-1,both,migration/migration_model.py tip_speed_params,
+MigParams,k_akt_off,0.005,s^-1,both,migration/migration_model.py tip_speed_params,
+MigParams,K_mlck,0.06,uM,both,migration/migration_model.py tip_speed_params,
+MigParams,n_mlck,2.0,1,both,migration/migration_model.py tip_speed_params,
+MigParams,tau_mlc,10.0,s,both,migration/migration_model.py tip_speed_params,
+MigParams,m0_motor,0.5,1,wall soma,migration/migration_model.py tip_speed_params,
+MigParams,v_basal,2.0,um/min,wall soma,migration/migration_model.py tip_speed_params,
+MigParams,v_max,4.0,um/min,wall soma,migration/migration_model.py tip_speed_params,
+MigParams,kappa,30.0,1,wall soma,migration/migration_model.py tip_speed_params,
+MigParams,p_noise,0.05,1,wall soma,migration/migration_model.py tip_speed_params,
+MigParams,v_proc_max,6.0,um/min,inactive,migration/migration_model.py tip_speed_params,legacy two-pole readout
+MigParams,K_pol,0.1,1,inactive,migration/migration_model.py tip_speed_params,legacy two-pole readout
+MigParams,w_p2y12,1.0,1,both,migration/migration_model.py tip_speed_params,
+MigParams,pi3k_block,0.0,1,both,migration/migration_model.py tip_speed_params,
+MigParams,sensing,competitive,mode,both,migration/migration_model.py tip_speed_params,
+MigParams,sensing_half,0.01,1,both,migration/migration_model.py tip_speed_params,
+MigParams,sensing_power,1.7,1,both,migration/migration_model.py tip_speed_params,
+MigParams,expression_power,2.0,1,both,migration/migration_model.py tip_speed_params,

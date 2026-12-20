@@ -1,0 +1,26 @@
+scope,parameter,value,units,meaning
+main,profiles,rise11|pause11|spare11|slow10|sensing22,identifiers,See candidates.csv for values unchanged by default
+main,dose,100|1000|3000|10000,uM,ATP at the source boundary
+main,radius,25|40|50|55|60,um,Distance from soma centre to source centre
+all,groups,245-252,preparation,Paired across conditions
+all,motion_seed,70000+group,integer,Reuses the first 360 motion steps
+all,duration,3600,s,720 updates with initial and final positions
+all,interval,5,s,Motion and joint contact observation
+all,horizons,30|45|60,min,First hit and simultaneous contact with administrative censoring
+all,late_window,120,frames,Last ten minutes ending at each horizon
+all,contact,2,um,Minimum tip distance within cell
+on,leader,1,flag,As selected in candidates.csv
+off,leader,0,flag,No bypass or reservation or leader-specific noise or ceiling or protection from shortening
+switch,bypass,0,flag,Other privileges retained at 10 mM for the three declining motors
+reach,max_single,75,um,60 um start at 10 mM with the original 240 um total budget and revised reserve
+gate,extension_gate,0.6,fraction,10 mM at 40 and 60 um with intact directions
+enzyme1,rate_multiplier,1,fold,40 um with 1 to 10 mM and 60 um at 10 mM
+enzyme10,rate_multiplier,10,fold,40 um with 1 to 10 mM and 60 um at 10 mM
+bdf,signal,BDF,method,Stiff solver at 60 um and 10 mM with priority
+negative,dose,0,uM,Pausing on and off at all five distances
+matched,strength,0.38|0.5789473684210527,fraction,spare10 on and slow11 on and off at 60 um and 10 mM
+observation,2019,30,s,20 min duration
+observation,2024,20,s,30 min duration
+observation,sigma,0|0.05|0.10|0.20,um,Normal error per sampled coordinate at 40 um
+observation,repeats,256,readings,Per positive scale within preparation and dose
+tissue,tolerance,0.000001,um,Length excess in the archived three-hour assay

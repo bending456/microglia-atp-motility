@@ -1,0 +1,35 @@
+column,units,definition
+candidate,mode,Identifier in the original 75-setting screen
+family,mode,Mechanism family used for within-study comparisons
+kind,mode,Intervention added to the motor. The value none leaves the specified motor alone.
+strength,1,"Additional intervention only. desens multiplies forward RA to RAd, sensing sets maximal gradient attenuation, slow and spare set maximal chord decrement."
+low,1,Target on-probability at zero somatic ATP before priority
+high,1,Target on-probability at saturating somatic ATP before priority
+noise0,1,Shaft fluctuation multiplier at zero ATP before priority
+noise1,1,Shaft fluctuation multiplier at saturation before priority
+priority,1,Bypass the latent switch for a unique leader and set its ordinary fluctuation multiplier to one before jitter. True in the original screen.
+requested,1,"alternate recruitment rule, off"
+memory,mode,OU noise preset
+tau,s,activation relaxation time
+half,uM,somatic ATP half-response
+capacity,1,extension and withdrawal rate multiplier
+gain,1,maximal fractional rate increase
+cap,um/min,tip speed distribution upper asymptote
+soft,1,"soft clipping, off"
+center,um/min,median tip capacity
+spread,1,logit-scale dispersion
+turn,1,restoration of transverse steering for rear-facing arms
+basal,1,Leader proposal speed-cap fraction at zero ATP. The final tissue bound uses this fraction for every tip at zero ATP.
+follower,1,Proposal speed-cap fraction at zero ATP for all tips except the unique leader
+jitter,1,Fluctuation multiplier applied once to the unique leader after the priority reset
+fractional_decrement,1,derived as 1-high/low for pause and strength for slow or spare
+full_fit_2019,1,"Selected in any all-dose training comparison for 2019 (family, separate or shared)"
+full_fit_2024,1,"Selected in any all-dose training comparison for 2024 (family, separate or shared)"
+family_fit_2019,1,Within-family winner using all three 2019 training doses
+family_fit_2024,1,Within-family winner using all three 2024 training doses
+separate_fit_2019,1,Winner among all 30 eligible settings using all three 2019 training doses
+separate_fit_2024,1,Winner among all 48 eligible settings using all three 2024 training doses
+shared_fit,1,One setting selected from all 75 by pooled training MAE across both studies and all doses
+test,1,included in original test set
+distance,1,included in original radius panel
+wall_name,mode,archive alias if included in wall assay

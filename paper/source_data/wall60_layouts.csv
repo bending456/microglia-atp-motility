@@ -1,0 +1,19 @@
+motor,profile,layout,subset,post_treatment_selection,source_pairs,source_affected_pairs,source_terminal_pairs,excluded_pairs,n_pairs,intact_mean_um,blocked_mean_um,reversed_gt0_um,reversed_gt5_um,reversed_gt20_um,intact_affected_pairs,blocked_affected_pairs,either_pairs,either_episodes,either_peak_um,either_longest_s,either_cell_seconds,total_budget_pairs,total_budget_episodes,total_budget_peak_um,total_budget_longest_s,total_budget_cell_seconds,single_tip_pairs,single_tip_episodes,single_tip_peak_um,single_tip_longest_s,single_tip_cell_seconds
+settle,pausing,8,all_pairs,0,40,2,1,0,40,36.875284,-16.34389022,11,11,8,0,2,2,2,56.14321155,435,765,2,2,56.14321155,435,765,2,2,17.83074942,435,765
+settle,pausing,8,omit_any_excess,1,40,2,1,2,38,34.67684133,-18.78357893,10,10,8,0,0,0,0,0.0,0,0,0,0,0.0,0,0,0,0,0.0,0,0
+settle,pausing,9,all_pairs,0,40,5,0,0,40,35.56396425,-3.88594509,11,10,8,0,5,5,6,60.14469175,655,1920,5,6,60.14469175,655,1915,5,5,22.04525585,655,1885
+settle,pausing,9,omit_any_excess,1,40,5,0,5,35,25.12215317,0.46404924,7,6,5,0,0,0,0,0.0,0,0,0,0,0.0,0,0,0,0,0.0,0,0
+settle,pausing,pooled,all_pairs,0,80,7,1,0,80,36.21962412,-10.11491766,22,21,16,0,7,7,8,60.14469175,655,2685,7,8,60.14469175,655,2680,7,7,22.04525585,655,2650
+settle,pausing,pooled,omit_any_excess,1,80,7,1,7,73,30.09582646,-9.55526406,17,16,13,0,0,0,0,0.0,0,0,0,0,0.0,0,0,0,0,0.0,0,0
+spare11,selective slowing,8,all_pairs,0,40,2,1,0,40,36.83953232,-16.22862166,14,14,8,0,2,2,2,56.0025343,435,755,2,2,56.0025343,435,755,2,2,17.66305901,435,755
+spare11,selective slowing,8,omit_any_excess,1,40,2,1,2,38,35.04284378,-18.69634898,13,13,8,0,0,0,0,0.0,0,0,0,0,0.0,0,0,0,0,0.0,0,0
+spare11,selective slowing,9,all_pairs,0,40,5,0,0,40,33.87314549,-3.01605033,11,11,8,0,5,5,6,59.16484647,455,1590,5,6,59.16484647,455,1585,5,5,21.15173685,455,1555
+spare11,selective slowing,9,omit_any_excess,1,40,5,0,5,35,24.75746639,1.36499707,7,7,5,0,0,0,0,0.0,0,0,0,0,0.0,0,0,0,0,0.0,0,0
+spare11,selective slowing,pooled,all_pairs,0,80,7,1,0,80,35.35633891,-9.622336,25,25,16,0,7,7,8,59.16484647,455,2345,7,8,59.16484647,455,2340,7,7,21.15173685,455,2310
+spare11,selective slowing,pooled,omit_any_excess,1,80,7,1,7,73,30.11149846,-9.07789539,20,20,13,0,0,0,0,0.0,0,0,0,0,0.0,0,0,0,0,0.0,0,0
+slow10,uniform slowing,8,all_pairs,0,40,2,0,0,40,35.90945657,-16.14768639,14,12,8,0,2,2,2,55.99127004,425,785,2,2,55.99127004,425,780,2,2,17.6349107,425,785
+slow10,uniform slowing,8,omit_any_excess,1,40,2,0,2,38,34.15486035,-18.69200625,13,12,8,0,0,0,0,0.0,0,0,0,0,0.0,0,0,0,0,0.0,0,0
+slow10,uniform slowing,9,all_pairs,0,40,5,0,0,40,33.27983195,-4.10857945,11,11,8,0,5,5,6,58.80863455,1105,2320,5,6,58.80863455,1105,2300,5,5,20.68802447,1100,2275
+slow10,uniform slowing,9,omit_any_excess,1,40,5,0,5,35,22.4662909,-0.21341063,7,7,5,0,0,0,0,0.0,0,0,0,0,0.0,0,0,0,0,0.0,0,0
+slow10,uniform slowing,pooled,all_pairs,0,80,7,0,0,80,34.59464426,-10.12813292,25,23,16,0,7,7,8,58.80863455,1105,3105,7,8,58.80863455,1105,3080,7,7,20.68802447,1100,3060
+slow10,uniform slowing,pooled,omit_any_excess,1,80,7,0,7,73,28.55075171,-9.83240561,20,19,13,0,0,0,0,0.0,0,0,0,0,0.0,0,0,0,0,0.0,0,0

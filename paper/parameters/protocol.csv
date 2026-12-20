@@ -1,0 +1,102 @@
+domain,parameter,value,units,source,note
+both,K_d,2.0,uM,group_migration/receptor_field.py and time_average.py,
+both,span,5.0,um,group_migration/receptor_field.py and time_average.py,
+both,trials_per_patch,2048,count/5s,group_migration/receptor_field.py and time_average.py,Fresh binomial measurements of occupancy for steering. The kinetic receptor states evolve deterministically for given inputs.
+both,patch_floor,0.01,1,group_migration/receptor_field.py and time_average.py,
+both,patches_per_tip,4,count,group_migration/receptor_field.py and time_average.py,
+both,motion_step,5.0,s,group_migration/receptor_field.py and time_average.py,
+both,agonist_filter_tau,30.0,s,group_migration/receptor_field.py and time_average.py,
+both,leader_filter_tau,30.0,s,tools/physical_motor.py,Smoothed local ADP + atp_rel times ATP at the soma and tips. Ranking uses centre concentrations independently of patch sampling noise.
+both,ATP_Hill_exponent,2,1,tools/physical_motor.py,
+both,capacity_lower,2.0,um/min,tools/physical_motor.py,
+both,capacity_group_loading,0.3,1,tools/physical_motor.py,
+both,capacity_cell_loading,0.5,1,tools/physical_motor.py,
+both,capacity_tip_loading,0.812403840463596,1,tools/physical_motor.py,
+both,initial_angle_sd,0.3,rad,tools/uncertainty_ensemble.py and clear_wall_solver.py,
+both,OU_tau,30.0,s,tools/exposure_motion.py,Stationary unit-variance velocity integrated over each motion step and normalised for long-time diffusion.
+both,OU_amplitude,1.0,1,tools/exposure_motion.py,
+both,R,5.0,um,tools/clear_geometry.c,soma radius
+both,PAD,0.0001,um,tools/clear_geometry.c,geometry clearance pad
+both,NS,2048.0,count,tools/sensitivity_kernels.c,lookup nodes including zero
+both,S,0.5,s,tools/sensitivity_kernels.c,Fast solver channel step. The calcium calculation uses the mean of start and end conductances.
+both,DT,5.0,s,tools/sensitivity_kernels.c,outer step
+both,Ca_substep,0.1,s,tools/sensitivity_kernels.c,
+both,positive_grid_min,1e-12,uM,tools/sensitivity_kernels.c,First positive node in scaled coordinates. The kernel uses the zero-input matrix for values at or below this node.
+both,positive_grid_max,1000.0,uM,tools/sensitivity_kernels.c,Highest node before applying lookup_scale. Transition matrices interpolate linearly in log concentration.
+both,bath_V_atp,0.0557989626448314,uM/s,tools/exposure_field.py,before access multiplier
+both,bath_V_adp,0.09904755613722294,uM/s,tools/exposure_field.py,before access multiplier
+both,access_multiplier,100,1,tools/physical_replay.py and exposure_wall.py,Assumed multiplier of both fitted bath capacities. All Vbg entries already include this factor.
+both,patch_seed_prefix,811,integer,group_migration/receptor_field.py,"prefix, motion seed, channel (0 agonist or 1 adenosine)"
+both,activation_seed_prefix,984723,integer,tools/kinematics_motion.py,"prefix, motion seed"
+both,capacity_seed_prefix,718339,integer,tools/physical_motor.py,"prefix, motion seed"
+both,OU_seed_prefix,492071,integer,tools/exposure_motion.py,"prefix, motion seed"
+focal,expression_seed_prefix,89317,integer,tools/hierarchy_focal.py,"prefix, level (0 group, 1 slice, 2 cell), group, slice if level > 0"
+focal,cells,8,count,tools/clear_focal.py and exposure_field.py and turnover_field.py,
+focal,duration,1800.0,s,tools/clear_focal.py and exposure_field.py and turnover_field.py,Original fitting and comparison trajectories. The 2019 observer uses the first 1200 s.
+focal,radius_source,1.0,um,tools/clear_focal.py and exposure_field.py and turnover_field.py,Field boundary only. Tips can enter the source and sample its boundary values at or inside this radius.
+focal,D,191.40624999999997,um^2/s,tools/clear_focal.py and exposure_field.py and turnover_field.py,
+focal,outer,1601.0,um,tools/clear_focal.py and exposure_field.py and turnover_field.py,
+focal,dr,1.0,um,tools/clear_focal.py and exposure_field.py and turnover_field.py,
+focal,dt_field,0.25,s,tools/clear_focal.py and exposure_field.py and turnover_field.py,
+focal,Vbg_atp,5.57989626448314,uM/s,tools/clear_focal.py and exposure_field.py and turnover_field.py,Includes access_multiplier.
+focal,Km_atp,17.0,uM,tools/clear_focal.py and exposure_field.py and turnover_field.py,
+focal,Vbg_adp,9.904755613722294,uM/s,tools/clear_focal.py and exposure_field.py and turnover_field.py,Includes access_multiplier.
+focal,Km_adp,22.0,uM,tools/clear_focal.py and exposure_field.py and turnover_field.py,
+focal,adenosine,0.0,uM,tools/clear_focal.py and exposure_field.py and turnover_field.py,
+focal,obstacles,0,count,tools/clear_focal.py and exposure_field.py and turnover_field.py,
+focal,cell_CD39,0.0,s^-1,tools/clear_focal.py and exposure_field.py and turnover_field.py,
+focal,group_CV,0.1,1,tools/hierarchy_focal.py,Coefficient of variation for the corresponding multiplicative P2Y12 expression draw.
+focal,slice_CV,0.1,1,tools/hierarchy_focal.py,Coefficient of variation for the corresponding multiplicative P2Y12 expression draw.
+focal,cell_CV,0.2,1,tools/hierarchy_focal.py,Coefficient of variation for the corresponding multiplicative P2Y12 expression draw.
+focal,ATP_source_0,100,uM,tools/mech_batch.py and mech_external_runs.py,distance only
+focal,lookup_scale_0,1,1,tools/clear_focal.py and mech_external_runs.py,ATP source 100 uM
+focal,ATP_source_1,1000,uM,tools/mech_batch.py and mech_external_runs.py,"train, test and distance"
+focal,lookup_scale_1,1,1,tools/clear_focal.py and mech_external_runs.py,ATP source 1000 uM
+focal,ATP_source_2,3000,uM,tools/mech_batch.py and mech_external_runs.py,"train, test and distance"
+focal,lookup_scale_2,10,1,tools/clear_focal.py and mech_external_runs.py,ATP source 3000 uM
+focal,ATP_source_3,10000,uM,tools/mech_batch.py and mech_external_runs.py,"train, test and distance"
+focal,lookup_scale_3,10,1,tools/clear_focal.py and mech_external_runs.py,ATP source 10000 uM
+focal,ATP_source_4,100000,uM,tools/mech_batch.py and mech_external_runs.py,external stress only
+focal,lookup_scale_4,100,1,tools/clear_focal.py and mech_external_runs.py,ATP source 100000 uM
+focal,radius_0,40,um,tools/mech_batch.py,primary
+focal,radius_1,25,um,tools/mech_batch.py,distance only
+focal,radius_2,60,um,tools/mech_batch.py,distance only
+wall,cells,40,count,tools/clear_wall.py and physical_wall_geometry.py and hierarchy_wall.py,
+wall,duration,10800.0,s,tools/clear_wall.py and physical_wall_geometry.py and hierarchy_wall.py,
+wall,soma_cap,6.0,um/min,tools/clear_wall.py and physical_wall_geometry.py and hierarchy_wall.py,Also limited by the slowest final tip speed cap for that cell.
+wall,local_weight,0.0,1,tools/clear_wall.py and physical_wall_geometry.py and hierarchy_wall.py,
+wall,grid_nx,8,count,tools/clear_wall.py and physical_wall_geometry.py and hierarchy_wall.py,
+wall,grid_ny,5,count,tools/clear_wall.py and physical_wall_geometry.py and hierarchy_wall.py,
+wall,grid_jitter_half_width,0.35,box fraction,tools/clear_wall.py and physical_wall_geometry.py and hierarchy_wall.py,
+wall,Lx,600.0,um,tools/exposure_wall.py tissue,
+wall,Ly,400.0,um,tools/exposure_wall.py tissue,
+wall,dx,5.0,um,tools/exposure_wall.py tissue,
+wall,D_free,490.0,um^2/s,tools/exposure_wall.py tissue,
+wall,tortuosity,1.6,1,tools/exposure_wall.py tissue,
+wall,sigma_D,0.5,1,tools/exposure_wall.py tissue,
+wall,corr_len,25.0,um,tools/exposure_wall.py tissue,
+wall,n_obst,60,count,tools/exposure_wall.py tissue,
+wall,r_obst_min,6.0,um,tools/exposure_wall.py tissue,
+wall,r_obst_max,14.0,um,tools/exposure_wall.py tissue,
+wall,D_obst_frac,0.02,1,tools/exposure_wall.py tissue,
+wall,A_src,30.0,uM,tools/exposure_wall.py tissue,Fields initially empty. During updates the left edge fixes ATP and has zero normal flux for other species. Other edges are zero sinks except source corners.
+wall,t_src_off,inf,s,tools/exposure_wall.py tissue,
+wall,Vbg_atp,5.57989626448314,uM/s,tools/exposure_wall.py tissue,Includes access_multiplier.
+wall,Km_atp,17.0,uM,tools/exposure_wall.py tissue,
+wall,Vbg_adp,9.904755613722294,uM/s,tools/exposure_wall.py tissue,Includes access_multiplier.
+wall,Km_adp,22.0,uM,tools/exposure_wall.py tissue,
+wall,a_cell,150.0,um^2,tools/exposure_wall.py tissue,
+wall,k_cd39_cell,0.05,s^-1,tools/exposure_wall.py tissue,
+wall,Q_max,0.0,uM um^2/s,tools/exposure_wall.py tissue,ATP release disabled
+wall,K_rel,0.2,uM,tools/exposure_wall.py tissue,inactive
+wall,n_rel,4.0,1,tools/exposure_wall.py tissue,inactive
+wall,tau_rel,20.0,s,tools/exposure_wall.py tissue,inactive
+wall,pool,30000.0,uM um^2,tools/exposure_wall.py tissue,inactive
+wall,tau_refill,600.0,s,tools/exposure_wall.py tissue,inactive
+wall,dt_field,1.0,s,tools/exposure_wall.py tissue,"Forward Euler reactions, nonnegative clipping, boundary updates and implicit diffusion."
+wall,V73,4.5,uM/s,tools/exposure_wall.py tissue,
+wall,Km73,15.0,uM,tools/exposure_wall.py tissue,
+wall,k_ado,1.0,s^-1,tools/exposure_wall.py tissue,First-order adenosine removal. At the 1 s Euler step the pre-diffusion value depends only on production before clipping and boundary updates.
+wall,D_ado_free,790.0,um^2/s,tools/exposure_wall.py tissue,
+wall,D_tnf_free,90.0,um^2/s,tools/exposure_wall.py tissue,inactive
+wall,k_tnf,0.001,s^-1,tools/exposure_wall.py tissue,inactive

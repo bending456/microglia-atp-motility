@@ -1,0 +1,5 @@
+# Preserve the exact archived bytes across checkouts, including reference CSVs.
+* -text
+*.npz binary
+*.png binary
+*.pdf binary

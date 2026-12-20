@@ -1,0 +1,3 @@
+study,radius,dose_mM,observer,metric,published_um_min,published_pm,processes,fields_or_experiments,mice,sim_um_min,sim_groups,sim_min,sim_max,error_um_min,ratio
+pagani,40,3,all,path,2.39,0.05,210,8,4.0,1.6258118669841766,8,1.605600891775156,1.6533199313817757,-0.7641881330158236,0.6802560112904504
+davalos,40,10,arrival30,inward,1.1,0.05,30,3,,4.860476961352061,8,4.698298281071558,5.067286279616345,3.760476961352061,4.418615419410965
