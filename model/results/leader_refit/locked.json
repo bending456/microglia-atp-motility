@@ -1,0 +1,73 @@
+{
+  "selected": [
+    {
+      "key": "spare_on_57_53000",
+      "family": "spare",
+      "mode": "on",
+      "p": 0.57,
+      "k": 0.53,
+      "stage": "test"
+    },
+    {
+      "key": "pause_on_57_53000",
+      "family": "pause",
+      "mode": "on",
+      "p": 0.57,
+      "k": 0.53,
+      "stage": "test"
+    },
+    {
+      "key": "slow_on_57_33000",
+      "family": "slow",
+      "mode": "on",
+      "p": 0.57,
+      "k": 0.33,
+      "stage": "test"
+    },
+    {
+      "key": "slow_off_67_38000",
+      "family": "slow",
+      "mode": "off",
+      "p": 0.67,
+      "k": 0.38,
+      "stage": "test"
+    },
+    {
+      "key": "pause_off_67_38000",
+      "family": "pause",
+      "mode": "off",
+      "p": 0.67,
+      "k": 0.38,
+      "stage": "test"
+    }
+  ],
+  "groups": [
+    241,
+    242,
+    243,
+    244
+  ],
+  "holdout": [
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252
+  ],
+  "doses": [
+    1000,
+    3000,
+    10000
+  ],
+  "targets": {
+    "1000": 1.54,
+    "3000": 1.22,
+    "10000": 0.97
+  },
+  "radius": 40,
+  "test_match_tolerance": 0.02,
+  "training_hash": "c03cbdb8f042ed9487591f9187576a914963372c01ccb893edf56fdff5c59220"
+}

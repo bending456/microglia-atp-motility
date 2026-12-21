@@ -1,0 +1,9 @@
+tracking,soma,specifications,concordant
+fixed,East,24,11
+fixed,North,24,1
+fixed,South,24,24
+fixed,West,24,23
+moving,East,24,5
+moving,North,24,0
+moving,South,24,1
+moving,West,24,23

@@ -1,0 +1,29 @@
+Verified initial conditions membrane_compare/runs/original_on_10000_60_245.npz
+Verified initial conditions membrane_compare/runs/original_off_10000_60_245.npz
+Verified initial conditions membrane_compare/runs/membrane_off_10000_60_245.npz
+Verified initial conditions p2feedback/runs/local_10000_60_245_focal.npz
+Verified initial conditions ramified/runs/primary_branch_10000_60_245.npz
+Verified initial conditions autocrine/runs/primary_soma_10000_60_245.npz
+Verified initial conditions autocrine/runs/primary_tips_10000_60_245.npz
+Verified initial conditions autocrine/runs/primary_mixed_10000_60_245.npz
+Verified initial conditions armca/runs/primary_arm_10000_60_245.npz
+Verified initial conditions vesicle/runs/primary_vesicle_10000_60_245.npz
+Verified initial conditions competition/runs/primary_combined_10000_60_245.npz
+Verified initial conditions transport/runs/primary_coupled_10000_60_245.npz
+Verified initial conditions stability/runs/primary_both_10000_60_245.npz
+Verified initial conditions contact/runs/primary_contact_10000_60_245.npz
+Case, 8-10 lead, 8-30 lead, 8-60 lead, hit30, hit60, mean first contact capped at 60
+original_on 62 62 54 60 64 20.281
+original_off 25 12 9 0 16 58.087
+membrane_off 24 8 6 0 38 53.978
+local 44 18 8 61 64 22.319
+branch 48 16 8 58 64 22.724
+soma 44 24 10 59 63 23.035
+tips 49 22 8 58 63 23.408
+mixed 44 22 8 58 63 23.211
+arm 42 21 11 59 64 22.701
+vesicle 43 19 9 59 64 22.678
+combined 39 27 6 23 64 32.701
+coupled 48 13 2 62 64 16.35
+both 57 38 14 57 64 20.057
+contact 57 42 33 57 64 19.978

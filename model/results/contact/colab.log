@@ -1,0 +1,15 @@
+Verified source cells and 90 project files, SHA256 1a559b2674d6e16bdf04c54b178bdae90344545a3db8154540d61b7004b06da9
+primary 4 of 4 aggregate rows, 32 preparation tuples
+replication 3 of 3 aggregate rows, 48 preparation tuples
+7 paired runs, 119 paired values, 45 differences at displayed precision
+held30 4 differences, maximum absolute 2.0
+held60 3 differences, maximum absolute 2.0
+hit30 2 differences, maximum absolute 1.0
+lost 1 differences, maximum absolute 1.0
+births 5 differences, maximum absolute 16.0
+pruned 4 differences, maximum absolute 24.0
+rmst60 5 differences, maximum absolute 0.2929687533333336
+early 5 differences, maximum absolute 0.0007749368622209651
+advance 5 differences, maximum absolute 0.01309610932929317
+v2024_arrival 6 differences, maximum absolute 0.001919869857351264
+tips60 5 differences, maximum absolute 0.0625

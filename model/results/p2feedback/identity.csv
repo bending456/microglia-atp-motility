@@ -1,0 +1,14 @@
+cohort,case,leaders,led_both,same_leader,unique_first_both,same_first,first_without_lead
+primary,original_on,62,62,62,64,64,2
+primary,membrane_off,24,24,15,38,30,25
+primary,local,44,43,36,63,48,19
+primary,pip_only,28,27,23,58,48,31
+primary,pooled,30,29,24,60,45,31
+primary,strong,46,45,39,62,51,18
+primary,weak,35,35,28,63,48,29
+primary,equal,49,49,42,62,49,15
+fresh,original_on,127,127,127,127,127,1
+fresh,membrane_off,53,53,33,76,57,41
+fresh,local,87,87,75,127,103,41
+fresh,strong,80,80,70,127,102,48
+fresh,pip_only,82,82,65,119,94,41

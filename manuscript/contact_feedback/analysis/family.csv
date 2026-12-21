@@ -1,0 +1,16 @@
+sampler,end_min,case,reference,n,case_count,reference_count,gained,lost,count_difference,count_low,count_high,delta_pp,lo_pp,hi_pp
+standard,10,original_on,both,192,189,168,21,0,21,14,29,10.9375,7.29166667,15.10416667
+standard,10,contact,both,192,168,168,0,0,0,0,0,0.0,0.0,0.0
+standard,30,original_on,both,192,186,125,62,1,61,48,74,31.77083333,25.0,38.54166667
+standard,30,contact,both,192,129,125,7,3,4,-2,10,2.08333333,-1.04166667,5.20833333
+standard,60,original_on,both,192,162,44,118,0,118,107,130,61.45833333,55.72916667,67.70833333
+standard,60,contact,both,192,98,44,56,2,54,41,67,28.125,21.35416667,34.89583333
+matched,10,anchor,both,192,164,164,0,0,0,0,0,0.0,0.0,0.0
+matched,10,broadcast,both,192,164,164,0,0,0,0,0,0.0,0.0,0.0
+matched,10,contact,both,192,164,164,0,0,0,0,0,0.0,0.0,0.0
+matched,30,anchor,both,192,117,117,0,0,0,0,0,0.0,0.0,0.0
+matched,30,broadcast,both,192,132,117,15,0,15,9,22,7.8125,4.6875,11.45833333
+matched,30,contact,both,192,132,117,15,0,15,9,22,7.8125,4.6875,11.45833333
+matched,60,anchor,both,192,45,43,4,2,2,-3,7,1.04166667,-1.5625,3.64583333
+matched,60,broadcast,both,192,99,43,57,1,56,42,71,29.16666667,21.875,36.97916667
+matched,60,contact,both,192,96,43,55,2,53,39,68,27.60416667,20.3125,35.41666667

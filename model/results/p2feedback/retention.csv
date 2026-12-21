@@ -1,0 +1,14 @@
+cohort,case,dose,radius,mode,arrived,lost,absent_at_least_12_samples,largest_absence_samples,at_60min,joint_at_60min
+primary,original_on,10000,60,focal,64,0,0,0,64,8
+primary,membrane_off,10000,60,focal,38,5,4,90,38,0
+primary,local,10000,60,focal,64,12,4,198,62,6
+primary,pip_only,10000,60,focal,58,9,4,52,54,2
+primary,pooled,10000,60,focal,60,11,7,197,55,3
+primary,strong,10000,60,focal,63,5,5,203,62,6
+primary,weak,10000,60,focal,63,3,1,48,63,7
+primary,equal,10000,60,focal,62,6,2,217,61,6
+fresh,original_on,10000,60,focal,127,0,0,0,127,15
+fresh,membrane_off,10000,60,focal,76,3,2,18,75,0
+fresh,local,10000,60,focal,128,14,7,132,127,15
+fresh,strong,10000,60,focal,128,17,8,232,128,16
+fresh,pip_only,10000,60,focal,122,19,13,144,117,7

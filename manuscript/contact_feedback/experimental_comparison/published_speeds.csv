@@ -1,0 +1,7 @@
+study,cohort,dose_mM,mean_um_min,sem_um_min,unit,n_units,n_animals,source
+2024,Six-month APOE3 CA1,1,1.54,0.12,cell,12,4,https://doi.org/10.1186/s13024-024-00714-y
+2024,Six-month APOE3 CA1,3,1.22,0.10,cell,26,6,https://doi.org/10.1186/s13024-024-00714-y
+2024,Six-month APOE3 CA1,10,0.97,0.06,cell,29,6,https://doi.org/10.1186/s13024-024-00714-y
+2019,Control CA1,1,1.50,0.05,slice,10,3,https://doi.org/10.1523/ENEURO.0056-19.2019
+2019,Control CA1,3,2.70,0.04,slice,39,10,https://doi.org/10.1523/ENEURO.0056-19.2019
+2019,Control CA1,10,5.30,0.14,slice,10,3,https://doi.org/10.1523/ENEURO.0056-19.2019

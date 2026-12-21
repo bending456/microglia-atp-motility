@@ -1,0 +1,11 @@
+test_local_anchor_and_exclusion_of_self (test_contact.ContactTests.test_local_anchor_and_exclusion_of_self) ... ok
+test_no_effect_before_first_contact_and_disabled_parity (test_contact.ContactTests.test_no_effect_before_first_contact_and_disabled_parity) ... ok
+test_pulse_and_release (test_contact.ContactTests.test_pulse_and_release) ... ok
+test_relabel_all_arms (test_contact.ContactTests.test_relabel_all_arms) ... ok
+test_sensor_boundary_translation_and_daughters (test_contact.ContactTests.test_sensor_boundary_translation_and_daughters) ... ok
+test_simultaneous_contacts_and_cell_isolation (test_contact.ContactTests.test_simultaneous_contacts_and_cell_isolation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 7.236s
+
+OK

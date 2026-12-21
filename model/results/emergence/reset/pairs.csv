@@ -1,0 +1,13 @@
+key,reference,endpoint,mean_diff,ci_low,ci_high,higher,lower,max_xy_um,max_density_delta,first_divergent_s
+local_full,full,sustained,0.015625,-0.03125,0.0625,5,3,23.4959517658,0.967762827873,5
+local_full,full,contact,-0.515625,-0.5859375,-0.4453125,0,66,23.4959517658,0.967762827873,5
+local_full,full,restricted_min,6.25260416667,5.21547851563,7.31319986979,86,0,23.4959517658,0.967762827873,5
+local_full,static,sustained,0.0625,0.0078125,0.1171875,11,3,17.2816803187,4.99935674667,5
+local_full,static,contact,-0.0703125,-0.1171875,-0.0234375,2,11,17.2816803187,4.99935674667,5
+local_full,static,restricted_min,0.908854166667,0.438785807292,1.44663085937,31,2,17.2816803187,4.99935674667,5
+local_y_cycle_only,y_cycle_only,sustained,-0.015625,-0.0546875,0.0234375,3,5,22.6124213802,0,5
+local_y_cycle_only,y_cycle_only,contact,-0.4765625,-0.5390625,-0.4140625,0,61,22.6124213802,0,5
+local_y_cycle_only,y_cycle_only,restricted_min,7.02669270833,5.86197916667,8.18754882812,92,0,22.6124213802,0,5
+local_y_cycle_only,static,sustained,0,0,0,0,0,0.812306836085,0,2535
+local_y_cycle_only,static,contact,0,0,0,0,0,0.812306836085,0,2535
+local_y_cycle_only,static,restricted_min,0,0,0,0,0,0.812306836085,0,2535

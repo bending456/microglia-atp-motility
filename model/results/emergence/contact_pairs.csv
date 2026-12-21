@@ -1,0 +1,5 @@
+key,reference,gained,lost,diff,ci_low,ci_high,led_in_both,same_leader
+hour_10000_full,hour_10000_static,42,0,0.328125,0.2421875,0.4140625,43,43
+hour_1000_full,hour_1000_static,5,0,0.0390625,0.015625,0.0703125,77,77
+hour_100_full,hour_100_static,0,0,0,0,0,79,79
+hour_3000_full,hour_3000_static,9,2,0.0546875,0.0078125,0.109375,70,70

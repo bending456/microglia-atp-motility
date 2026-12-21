@@ -1,0 +1,16 @@
+Derived 1344 cell-model records from 14 trajectory files.
+standard 10 min original_on 189 vs both 168 | change (pp) 10.9375 7.29166667 15.10416667
+standard 10 min contact 168 vs both 168 | change (pp) 0.0 0.0 0.0
+standard 30 min original_on 186 vs both 125 | change (pp) 31.77083333 25.0 38.54166667
+standard 30 min contact 129 vs both 125 | change (pp) 2.08333333 -1.04166667 5.20833333
+standard 60 min original_on 162 vs both 44 | change (pp) 61.45833333 55.72916667 67.70833333
+standard 60 min contact 98 vs both 44 | change (pp) 28.125 21.35416667 34.89583333
+matched 10 min anchor 164 vs both 164 | change (pp) 0.0 0.0 0.0
+matched 10 min broadcast 164 vs both 164 | change (pp) 0.0 0.0 0.0
+matched 10 min contact 164 vs both 164 | change (pp) 0.0 0.0 0.0
+matched 30 min anchor 117 vs both 117 | change (pp) 0.0 0.0 0.0
+matched 30 min broadcast 132 vs both 117 | change (pp) 7.8125 4.6875 11.45833333
+matched 30 min contact 132 vs both 117 | change (pp) 7.8125 4.6875 11.45833333
+matched 60 min anchor 45 vs both 43 | change (pp) 1.04166667 -1.5625 3.64583333
+matched 60 min broadcast 99 vs both 43 | change (pp) 29.16666667 21.875 36.97916667
+matched 60 min contact 96 vs both 43 | change (pp) 27.60416667 20.3125 35.41666667

@@ -1,0 +1,14 @@
+case,original_assignments,assignment_changed_by_10min,growth_leaders,matches_original_initial_assignment,growth_leader_in_both,same_growth_leader
+equal_off,64,1,25,15,24,16
+fit_pause_off,64,1,28,21,27,21
+fit_pause_on,64,1,64,63,62,62
+fit_slow_off,64,1,29,25,28,25
+fit_slow_on,64,1,53,52,52,52
+fit_spare_on,64,1,63,63,61,60
+membrane_fit_pause_off,64,1,30,21,28,21
+membrane_fit_slow_off,64,1,27,25,27,25
+membrane_off,64,1,24,14,24,15
+membrane_on,64,1,62,61,61,61
+original_off,64,1,25,15,24,16
+original_on,64,1,62,61,62,62
+shared_off,64,1,29,20,28,20

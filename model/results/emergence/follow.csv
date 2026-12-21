@@ -1,0 +1,9 @@
+key,n_leaders,initially_nearest,contact_by_10,retained_through_15,retained_through_20,cells_arrived,with_lead_arrived,no_lead_arrived,tied_first,leader_first
+hour_10000_full,55,35,0,44,34,70,33,37,0,23
+hour_10000_static,52,33,0,44,36,28,11,17,0,10
+hour_1000_full,81,63,0,68,58,122,77,45,0,66
+hour_1000_static,81,64,0,65,54,117,74,43,0,62
+hour_100_full,79,65,0,70,65,128,79,49,0,70
+hour_100_static,83,68,0,71,68,128,83,45,0,72
+hour_3000_full,75,57,0,59,50,113,66,47,1,55
+hour_3000_static,75,58,0,60,55,106,66,40,1,53

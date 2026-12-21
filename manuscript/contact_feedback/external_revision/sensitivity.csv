@@ -1,0 +1,11 @@
+study,measure,locations,fixed,updated,overlap,overlap_ids
+Pietramale 2025,mean_pct,3,2,3,2,left + lower_right
+Pietramale 2025,above96_point_change,3,2,3,2,left + lower_right
+Pietramale 2025,mean_over_soma_pct,3,2,3,2,left + lower_right
+Sun 2019,mean,4,3,1,1,West
+Sun 2019,30,4,3,1,1,West
+Sun 2019,60,4,3,1,1,West
+Sun 2019,90,4,3,1,1,West
+Wagner 2026,mean_pct,8,3,4,3,3 + 6 + 7
+Wagner 2026,above96_point_change,8,2,2,2,3 + 7
+Wagner 2026,mean_over_soma_pct,8,2,4,1,3

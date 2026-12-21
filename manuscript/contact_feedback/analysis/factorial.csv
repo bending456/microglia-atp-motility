@@ -1,0 +1,7 @@
+contrast,n,count_difference,count_low,count_high,delta_pp,lo_pp,hi_pp,gained,lost
+anchor_vs_both,192,2,0,5,1.04166667,0.0,2.60416667,2,0
+broadcast_vs_both,192,53,41,65,27.60416667,21.35416667,33.85416667,53,0
+contact_vs_both,192,51,39,63,26.5625,20.3125,32.8125,51,0
+contact_vs_broadcast,192,-2,-5,0,-1.04166667,-2.60416667,0.0,0,2
+contact_vs_anchor,192,49,37,61,25.52083333,19.27083333,31.77083333,49,0
+interaction,192,-4,-8,-1,-2.08333333,-4.16666667,-0.52083333,,

@@ -1,0 +1,12 @@
+stage,initial_index,index_20min,n_simulated
+Original priority,1.046465,0.7605058,64
+Priority removed,1.046465,0.8099218,64
+Dynamic membrane,1.046465,0.8027013,64
+Local P2Y12,1.046465,0.7741247,64
+Secondary branching,1.046465,0.7723202,64
+Arm calcium,1.046465,0.7742465,64
+Vesicles,1.046465,0.7740242,64
+Competition,1.046465,0.7259826,64
+Transport,1.046465,0.7261136,64
+Stabilisation and inhibition,1.046465,0.71215,64
+Contact feedback,1.046465,0.7100435,64

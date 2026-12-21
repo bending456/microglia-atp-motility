@@ -1,0 +1,23 @@
+Derived 1344 cell-model records from 14 trajectory files.
+Paired percentile bootstrap, 20000 draws, seed 20261221, 24 groups of 8.
+Thresholds and end 3 1 60 | original, previous, contact 167 65 112 | change from previous (pp) 24.47916667 16.66666667 32.29166667
+Thresholds and end 3 2 60 | original, previous, contact 164 50 105 | change from previous (pp) 28.64583333 22.39583333 34.89583333
+Thresholds and end 3 3 60 | original, previous, contact 156 38 99 | change from previous (pp) 31.77083333 24.47916667 39.0625
+Thresholds and end 3 5 60 | original, previous, contact 142 20 87 | change from previous (pp) 34.89583333 28.125 41.66666667
+Thresholds and end 5 1 60 | original, previous, contact 165 65 112 | change from previous (pp) 24.47916667 16.66666667 32.29166667
+Thresholds and end 5 2 10 | original, previous, contact 189 169 169 | change from previous (pp) 0.0 0.0 0.0
+Thresholds and end 5 2 30 | original, previous, contact 186 125 140 | change from previous (pp) 7.8125 5.20833333 10.41666667
+Thresholds and end 5 2 60 | original, previous, contact 162 50 105 | change from previous (pp) 28.64583333 22.39583333 34.89583333
+Thresholds and end 5 3 60 | original, previous, contact 155 38 99 | change from previous (pp) 31.77083333 24.47916667 39.0625
+Thresholds and end 5 5 60 | original, previous, contact 142 20 87 | change from previous (pp) 34.89583333 28.125 41.66666667
+Thresholds and end 7 1 60 | original, previous, contact 164 65 112 | change from previous (pp) 24.47916667 16.66666667 32.29166667
+Thresholds and end 7 2 60 | original, previous, contact 161 50 105 | change from previous (pp) 28.64583333 22.39583333 34.89583333
+Thresholds and end 7 3 60 | original, previous, contact 155 38 99 | change from previous (pp) 31.77083333 24.47916667 39.0625
+Thresholds and end 7 5 60 | original, previous, contact 142 20 87 | change from previous (pp) 34.89583333 28.125 41.66666667
+Matched uninterrupted leaders to 60 min {'both': 50, 'anchor': 52, 'broadcast': 103, 'contact': 101}
+anchor_vs_both | count 2 0 5 | pp 1.04166667 0.0 2.60416667
+broadcast_vs_both | count 53 41 65 | pp 27.60416667 21.35416667 33.85416667
+contact_vs_both | count 51 39 63 | pp 26.5625 20.3125 32.8125
+contact_vs_broadcast | count -2 -5 0 | pp -1.04166667 -2.60416667 0.0
+contact_vs_anchor | count 49 37 61 | pp 25.52083333 19.27083333 31.77083333
+interaction | count -4 -8 -1 | pp -2.08333333 -4.16666667 -0.52083333

@@ -1,0 +1,22 @@
+primary 8 preparations exactly equal through first contact, frames 89 198
+replication 16 preparations exactly equal through first contact, frames 71 173
+paired 8 preparations exactly equal through first contact, frames 80 201
+freshpairs 16 preparations exactly equal through first contact, frames 77 168
+Verified inputs and outcomes of 29 planned jobs and 2 additional component runs
+Largest feedback_error 3.6914915568786455e-15
+Largest budget_error 6.252776074688882e-13
+Largest pool_mass_error 4.095821675346197e-11
+Matched ablation both {'leaders': 161, 'held30': 121, 'held60': 50, 'hit60': 192, 'lost': 1}
+Matched ablation anchor {'leaders': 161, 'held30': 120, 'held60': 52, 'hit60': 192, 'lost': 1}
+Matched ablation broadcast {'leaders': 161, 'held30': 136, 'held60': 103, 'hit60': 192, 'lost': 1}
+Matched ablation contact {'leaders': 161, 'held30': 136, 'held60': 101, 'hit60': 192, 'lost': 1}
+Local original_on {'leaders': 189, 'held30': 186, 'held60': 162, 'hit30': 185, 'hit60': 191, 'at60': 191, 'lost': 0, 'rmst60': 19.505208333333332}
+Local both {'leaders': 169, 'held30': 125, 'held60': 50, 'hit30': 181, 'hit60': 192, 'at60': 192, 'lost': 1, 'rmst60': 18.342447916666664}
+Local contact {'leaders': 169, 'held30': 140, 'held60': 105, 'hit30': 181, 'hit60': 192, 'at60': 192, 'lost': 3, 'rmst60': 18.354600694444446}
+Verified source cells and 90 project files, SHA256 1a559b2674d6e16bdf04c54b178bdae90344545a3db8154540d61b7004b06da9
+primary 4 of 4 aggregate rows, 32 preparation tuples
+replication 3 of 3 aggregate rows, 48 preparation tuples
+Verified Colab comparison 74 of 119 values match at displayed precision
+Colab original_on {'leaders': 189, 'held30': 186, 'held60': 162, 'hit30': 185, 'hit60': 191, 'at60': 191, 'lost': 0, 'rmst60': 19.505208333333332}
+Colab both {'leaders': 169, 'held30': 127, 'held60': 50, 'hit30': 180, 'hit60': 192, 'at60': 192, 'lost': 1, 'rmst60': 18.46744792}
+Colab contact {'leaders': 169, 'held30': 140, 'held60': 103, 'hit30': 180, 'hit60': 192, 'at60': 192, 'lost': 2, 'rmst60': 18.440538196666665}

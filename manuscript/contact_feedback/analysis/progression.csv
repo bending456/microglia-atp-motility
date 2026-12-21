@@ -1,0 +1,15 @@
+stage,case,label,n,leaders,held30,held60,hit30,hit60,rmst60,source
+1,original_on,Original priority on,64,62,62,54,60,64,20.28125,membrane_compare/runs/original_on_10000_60_245.npz
+2,original_off,Original priority off,64,25,12,9,0,16,58.087239583333336,membrane_compare/runs/original_off_10000_60_245.npz
+3,membrane_off,Membrane dynamics,64,24,8,6,0,38,53.977864583333336,membrane_compare/runs/membrane_off_10000_60_245.npz
+4,local,Local P2Y₁₂ feedback,64,44,18,8,61,64,22.319010416666668,p2feedback/runs/local_10000_60_245_focal.npz
+5,branch,Branching and retraction,64,48,16,8,58,64,22.723958333333332,ramified/runs/primary_branch_10000_60_245.npz
+6,soma,ATP release at soma,64,44,24,10,59,63,23.03515625,autocrine/runs/primary_soma_10000_60_245.npz
+7,tips,ATP release at tips,64,49,22,8,58,63,23.407552083333332,autocrine/runs/primary_tips_10000_60_245.npz
+8,mixed,ATP at soma and tips,64,44,22,8,58,63,23.2109375,autocrine/runs/primary_mixed_10000_60_245.npz
+9,arm,Arm-specific Ca²⁺ gating,64,42,21,11,59,64,22.700520833333332,armca/runs/primary_arm_10000_60_245.npz
+10,vesicle,Vesicle turnover,64,43,19,9,59,64,22.678385416666668,vesicle/runs/primary_vesicle_10000_60_245.npz
+11,combined,Resource competition,64,39,27,6,23,64,32.700520833333336,competition/runs/primary_combined_10000_60_245.npz
+12,coupled,Motor transport and delivery,64,48,13,2,62,64,16.350260416666668,transport/runs/primary_coupled_10000_60_245.npz
+13,both,Stabilization and inhibition,64,57,38,14,57,64,20.057291666666668,stability/runs/primary_both_10000_60_245.npz
+14,contact,Contact feedback,64,57,42,33,57,64,19.977864583333332,contact/runs/primary_contact_10000_60_245.npz

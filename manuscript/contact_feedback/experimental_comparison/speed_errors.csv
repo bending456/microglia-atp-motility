@@ -1,0 +1,7 @@
+study,stage,n_doses,mae_um_min
+2024,Original priority,3,0.02294984889624785
+2024,Stabilisation and inhibition,3,0.16350320494768453
+2024,Contact feedback,3,0.089499204939168
+2019,Original priority,3,1.9572127258610452
+2019,Stabilisation and inhibition,3,1.9461632848540844
+2019,Contact feedback,3,1.9440591686882067

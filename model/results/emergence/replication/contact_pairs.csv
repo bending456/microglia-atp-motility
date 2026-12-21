@@ -1,0 +1,13 @@
+key,reference,gained,lost,diff,ci_low,ci_high,led_in_both,same_leader
+fresh_dilution,fresh_static,0,31,-0.2421875,-0.3203125,-0.1640625,42,42
+fresh_fixed_area,fresh_static,65,0,0.5078125,0.4296875,0.59375,43,43
+fresh_fixed_volume,fresh_static,59,0,0.4609375,0.390625,0.53125,44,44
+fresh_full,fresh_static,57,0,0.4453125,0.3671875,0.515625,45,45
+fresh_no_diffusion,fresh_static,57,0,0.4453125,0.390625,0.5,39,39
+fresh_no_retention,fresh_static,54,0,0.421875,0.359375,0.484375,39,39
+fresh_no_traffic,fresh_static,0,27,-0.2109375,-0.28125,-0.140625,42,42
+fresh_no_x_cycle,fresh_static,55,0,0.4296875,0.359375,0.5,43,43
+fresh_no_y_cycle,fresh_static,0,27,-0.2109375,-0.2890625,-0.140625,44,44
+fresh_strong_capture,fresh_static,56,0,0.4375,0.375,0.5078125,43,43
+fresh_y_cycle_only,fresh_static,61,0,0.4765625,0.4140625,0.5390625,44,44
+expected_full,expected_static,54,0,0.421875,0.3125,0.53125,61,61
